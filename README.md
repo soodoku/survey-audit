@@ -10,7 +10,7 @@ Browse the [ANES](#anes), [GSS](#gss) and [Pew](#pew) findings. Each case links 
 |---|---|---|---|
 | 2008 · Cumulative VCF0415 | Missing ratings become strong Democratic preferences | Coding error | [001](ANES/001-vp-index/) |
 | 2008 · Cumulative VCF0413 | Missing presidential ratings push the Democratic share above half | Coding error | [002](ANES/002-presidential-index/) |
-| 2008 · Cumulative VCF0656 | People who answered none of the trust questions receive zero | Coding error | [003](ANES/003-trust/) |
+| 2008 · Cumulative VCF0656 | Six people with no scorable trust answers receive zero | Coding discrepancy | [003](ANES/003-trust/) |
 | 2020 · Cumulative VCF0290–91 and VCF0412–15 | Six rating scores round half points differently from the instructions | Coding discrepancy | [004](ANES/004-rounding/) |
 | 1982, 1986, 1988, 1992 · Cumulative VCF0291 | Four identical pairs of party ratings produce 99 instead of 98 | Coding error | [005](ANES/005-party-index/) |
 | 1968 · Cumulative VCF0140 and VCF0140a | An advanced degree disappears in the shorter education measure | Internal conflict | [006](ANES/006-education-conflict/) |
